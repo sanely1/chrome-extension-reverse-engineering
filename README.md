@@ -2,7 +2,7 @@
 
 Extension Blueprint is an LLM-assisted workflow for understanding what Chrome extensions do. It takes an unpacked extension and produces a structured report about its components, permissions, network requests, browser storage, messaging, and data handling. Findings include references to the code so a reviewer can check the evidence.
 
-This repository accompanies my MSc thesis, *Extension Blueprint – LLM-Driven Reverse Engineering of Browser Extensions*, at LMU Munich. [LMU thesis defense listing](https://www.plai.ifi.lmu.de/teaching/oberseminar/index.html)
+This repository accompanies my MSc thesis, *Extension Blueprint – LLM-Driven Reverse Engineering of Browser Extensions*, at LMU Munich.
 
 ## Why this project exists
 
